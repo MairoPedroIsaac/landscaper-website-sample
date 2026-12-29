@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernway Lawn &amp; Landscape | Sample website</title>
+<meta name="description" content="Sample one-page website for a made-up lawn care and landscaping company, by Mairo Pedro Isaac.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--sky:#d5ecf7;--ink:#12291a;--deep:#1c4a28;--cut:#5fa83c;--cut2:#4b9233;--sun:#ffd22e;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-stretch:118%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,48px)}
+p{margin:0}a{color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:var(--sun);color:var(--ink);font:700 17px Archivo,Arial,sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#ffe071}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.note{background:var(--ink);color:#fff;font-size:14px;padding:9px 0}
+.hero{background:var(--sky)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.logo{font-weight:800;font-stretch:118%;font-size:20px;text-decoration:none;line-height:1.1}
+.tel{flex:none;font-weight:700;white-space:nowrap;padding:12px 0}
+.head{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:clamp(22px,4vw,48px) 12px}
+.head h1{font-size:clamp(38px,6vw,68px)}
+.head h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+.head h1 b{display:block;font-weight:inherit;animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.head h1 span+span b{animation-delay:.13s}
+@keyframes up{from{transform:translateY(105%)}}
+.head .btn{margin-top:18px}
+.yard{position:relative;overflow-x:clip}
+.yard svg{display:block;width:100%;height:clamp(360px,42vw,500px);overflow:visible}
+.drag{position:absolute;inset:auto 0 0;padding-bottom:16px}
+.drag label{display:block;color:#fff;font-weight:700;margin-bottom:4px;text-shadow:0 1px 3px #0008}
+input[type=range]{appearance:none;width:100%;height:44px;background:none;margin:0;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:#fff;border-radius:3px}
+input[type=range]::-moz-range-track{height:6px;background:#fff;border-radius:3px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:34px;height:34px;margin-top:-14px;border-radius:50%;background:var(--sun);border:4px solid var(--ink)}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--sun);border:4px solid var(--ink)}
+@media(max-width:720px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="note"><div class="w">Sample website by Mairo Pedro Isaac. The business and its details are made up.</div></div>
+<header class="hero" id="top">
+<div class="w top"><a class="logo" href="#top">Fernway Lawn &amp; Landscape</a><a class="tel" href="tel:+18635550142">(863) 555-0142</a></div>
+<div class="w head"><h1><span><b>Come home to</b></span><span><b>a finished yard.</b></span></h1>
+<div><p>Mowing, cleanups, sod and planting for homes around Lakeland. Send a few details and get your quote by text.</p><a class="btn" href="#quote">Get my free quote</a></div></div>
+<div class="yard">
+<svg id="scene" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A house with a front yard, overgrown on one side and freshly mowed on the other">
+<defs><clipPath id="cut"><rect id="cutr" x="0" y="0" width="700" height="500"/></clipPath></defs>
+<g fill="#8fc3a0"><ellipse cx="90" cy="180" rx="170" ry="90"/><ellipse cx="1090" cy="175" rx="210" ry="100"/><ellipse cx="330" cy="205" rx="130" ry="60"/></g>
+<path d="M430 92 600 20 770 92V104H430Z" fill="#33454f"/><path d="M455 104H745V232H455Z" fill="#fff"/><path d="M745 140H880V232H745Z" fill="#eef3f4"/><path d="M738 124H892V142H738Z" fill="#33454f"/>
+<path d="M578 150H622V232H578Z" fill="#c8412f"/><g fill="#6fa7c4"><path d="M485 138H545V188H485ZM655 138H715V188H655Z"/></g><path d="M765 165H862V232H765Z" fill="#cfdadd"/><path d="M765 187H862M765 209H862M515 138V188M685 138V188" stroke="#fff" stroke-width="4"/>
+<g fill="#7a5a3c"><path d="M300 120H318V236H300ZM952 110H970V236H952Z"/></g><g fill="#2f7a3c"><circle cx="309" cy="95" r="62"/><circle cx="265" cy="125" r="42"/><circle cx="355" cy="125" r="40"/><circle cx="961" cy="85" r="66"/><circle cx="915" cy="120" r="42"/><circle cx="1008" cy="118" r="44"/></g>
+<g id="wild"></g>
+<g clip-path="url(#cut)"><g id="neat"></g></g>
+<g id="mower"><ellipse cx="0" cy="44" rx="58" ry="9" fill="#12291a55"/><path d="M-30-6-78-66" stroke="#12291a" stroke-width="7" stroke-linecap="round"/><path d="M-90-66H-64" stroke="#12291a" stroke-width="9" stroke-linecap="round"/><path d="M-46 26V6Q-46-8-30-8H30Q50-8 52 14V26Z" fill="#ffd22e"/><path d="M-18-8V-28H18V-8Z" fill="#12291a"/><circle cx="-32" cy="30" r="15" fill="#12291a"/><circle cx="36" cy="32" r="12" fill="#12291a"/><circle cx="-32" cy="30" r="5" fill="#fff"/><circle cx="36" cy="32" r="4" fill="#fff"/></g>
+</svg>
+<div class="drag"><div class="w"><label for="mow">Drag to mow the yard</label><input type="range" id="mow" min="0" max="100" value="58"></div></div>
+</div></header>
+
+<style>
+main{position:relative;z-index:2;background:#fff}
+.work{padding-block:clamp(56px,8vw,104px)}
+.work ul{list-style:none;margin:36px 0 0;padding:0;border-top:2px solid var(--ink)}
+.work li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 40px;align-items:baseline;padding:22px 0;border-bottom:2px solid var(--ink);background:linear-gradient(90deg,var(--sun) 50%,transparent 50%) 100% 0/200% 100%;transition:background-position .45s,padding .45s}
+@media(hover:hover){.work li:hover{background-position:0 0;padding-left:20px}}
+.work strong{font-size:clamp(22px,3vw,32px);font-stretch:112%;line-height:1.15}
+@media(max-width:640px){.work li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><section class="work w"><h2>What we can take off your hands</h2><ul>
+<li><strong>Weekly mowing</strong><span>Cut, edged and blown clean on the same day each week.</span></li>
+<li><strong>Yard cleanups</strong><span>Overgrown beds, fallen branches and leaves, hauled away.</span></li>
+<li><strong>New sod</strong><span>Old grass out, soil levelled, fresh sod laid in rows.</span></li>
+<li><strong>Beds and planting</strong><span>Mulch, shrubs and flowers that can handle Florida heat.</span></li>
+<li><strong>Hedges and small trees</strong><span>Trimmed back from the house, driveway and roof.</span></li>
+</ul></section>
+
+<style>
+.area{background:var(--deep);color:#fff;padding-block:clamp(56px,8vw,96px)}
+.area .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px 56px}
+.area p.t{font-size:clamp(25px,3.8vw,42px);font-weight:700;line-height:1.25}
+.area small{display:block;margin-top:24px;font-size:15px;color:#d3e6d5}
+@media(max-width:720px){.area .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="area"><div class="w"><h2>Where we work</h2><div><p class="t">Lakeland, Winter Haven, Bartow, Mulberry, Auburndale and Plant City.</p><small>Just outside these towns? Call and ask.</small></div></div></section>
+
+<style>
+.quote{background:var(--sun);padding-block:clamp(56px,8vw,104px)}
+.quote .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px}
+.quote h2+p{margin-top:16px;max-width:38ch}
+form{display:grid;gap:16px}
+form label{font-weight:700;display:grid;gap:6px}
+form input,form select{width:100%;height:52px;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);font:16px Archivo,Arial,sans-serif}
+form .btn{background:var(--ink);color:#fff;justify-content:center}form .btn:hover{background:var(--deep)}
+.sms{margin-top:28px;background:#fff;border-radius:18px 18px 18px 4px;padding:16px 20px;max-width:400px}
+.sms b{display:block;font-size:14px;margin-bottom:4px}
+#done{font-weight:700}
+footer{background:var(--ink);color:#fff;padding-block:32px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+@media(max-width:720px){.quote .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="quote" id="quote"><div class="w"><div><h2>Tell us about your yard</h2><p>Your request goes straight to the owner's phone as a text.</p>
+<div class="sms"><b>What the owner receives</b><span id="msg"></span></div></div>
+<form id="f"><label>Your name<input id="nm" autocomplete="name" required></label><label>Phone number<input id="ph" type="tel" autocomplete="tel" required></label><label>Town<input id="tw" required></label><label>What do you need?<select id="sv"><option>Weekly mowing</option><option>A yard cleanup</option><option>New sod</option><option>Beds and planting</option><option>Hedges and small trees</option></select></label><button class="btn">Send my request</button><p id="done" role="status"></p></form>
+</div></section></main>
+<footer><div class="w"><strong>Fernway Lawn &amp; Landscape</strong><span>(863) 555-0142</span><span>Monday to Saturday, 7am to 6pm</span></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),R=(()=>{let s=7;return()=>(s=s*16807%2147483647)/2147483647})();
+// neat lawn: stripes running to the horizon
+let n='';for(let i=-14;i<14;i++)n+=`<path d="M${600+i*62} 232H${600+(i+1)*62+1}L${600+(i+1)*150+1} 500H${600+i*150}Z" fill="${i%2?'#5fa83c':'#4b9233'}"/>`;
+$('neat').innerHTML=n;
+// overgrown lawn: rows of tall tufts
+let w='<path d="M0 226H1200V500H0Z" fill="#8c9444"/>';
+for(let r=0;r<9;r++){const y=236+r*r*2.6+r*12,h=16+r*7;let d='';for(let x=-10;x<1210;x+=9+r*2.6)d+=`M${x|0} ${y+8|0}q${(R()*14-7)|0} ${-h*.6|0} ${(R()*26-13)|0} ${-(h*(.6+R()*.7))|0}q${3+r*.4} ${h*.5|0} ${5+r} ${h|0}Z`;w+=`<path d="${d}" fill="${['#a3a552','#7d8a3b','#b5b061'][r%3]}"/>`}
+$('wild').innerHTML=w;
+const mow=$('mow'),sc=$('scene');
+const draw=()=>{const k=Math.max(sc.clientWidth/1200,sc.clientHeight/500)||1,v=sc.clientWidth/k,x=600-v/2+v*mow.value/100;$('cutr').setAttribute('width',Math.max(0,x));$('mower').setAttribute('transform',`translate(${x} ${sc.clientWidth<720?290:335}) scale(1.25)`)};
+new ResizeObserver(draw).observe(sc);
+let auto=!matchMedia('(prefers-reduced-motion:reduce)').matches,t0;
+mow.addEventListener('input',()=>{auto=false;draw()});draw();
+if(auto)requestAnimationFrame(function go(t){if(!auto)return;t0??=t;const p=Math.min(1,(t-t0)/2600);mow.value=58*(1-(1-p)**3);draw();if(p<1)requestAnimationFrame(go)});
+const text=()=>{$('msg').textContent=`${$('nm').value||'Dana'} in ${$('tw').value||'Bartow'} needs: ${$('sv').value.toLowerCase()}. Call or text ${$('ph').value||'(863) 555-0177'}.`};
+$('f').addEventListener('input',()=>{$('done').textContent='';text()});
+$('f').addEventListener('submit',e=>{e.preventDefault();$('done').textContent='This is a sample, so nothing was sent. On the live site, the owner gets this text.'});
+text();
+}</script>
+</body></html>
